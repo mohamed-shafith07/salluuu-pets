@@ -1,0 +1,76 @@
+*{
+   margin: 0%;
+ }
+ .heading {
+   color: white;
+   background-color: black;
+   padding: 15px;
+ } 
+ h2,.home,.one{
+display: inline;
+
+ }
+ .home{
+  margin-left: 60%;
+  cursor: pointer;
+ }
+ .one{
+   color: grey;
+ }
+ .one:hover{
+   color: white;
+ }
+.welcome{
+   text-align: center;
+   margin: 20px;
+}
+  .topic{ 
+   text-align: center;
+ }
+ .box{
+   width: 300px;
+  border-color: black;
+  border-style: solid;
+  border-width: 4px;
+  margin: 10px;
+  text-align: center;
+  display: inline-block;
+ }
+ .box:hover{
+  color:white;
+  background-color: black;
+ }
+  
+  
+   .incubi,.incu,.bird,.cage{
+    display: inline-block;
+  
+  }
+  .incubi{
+    margin-left: 295px;
+  }
+  .bird{
+    margin-left: 140px
+  }
+  .cage{
+    margin-left: 140px ;
+  }
+  h3{
+    font-size: 23px;
+  }
+  .last{
+    text-align: center;
+    
+    background-color: black; 
+    color: white;
+    padding: 15px;
+  }
+  h4{
+    font-size: 23px;
+  }
+  h5{
+    font-size: 15px;
+  }
+  .center{
+    text-align: center;
+  }
